@@ -2,8 +2,8 @@ import os
 from PIL import Image   # só para abrir a imagem do disco
 
 # caminhos das pastas (ajuste para o que você tem)
-DIR_TREINO = "/Users/anadahora/Downloads/Base/Treino"
-DIR_TESTE  = "/Users/anadahora/Downloads/Base/Teste"
+DIR_TREINO = "caminho da pasta de treino"
+DIR_TESTE  = "caminho da pasta de teste"
 
 
 def ler_imagem_cinza(caminho):
